@@ -1,0 +1,169 @@
+@charset "UTF-8";
+
+header{
+
+    background-color: green;
+
+    padding: 10px;
+
+    text-align: center;
+
+}
+
+.nevbar ul {
+
+    list-style: none;
+
+    margin: 0;
+	
+
+}
+
+.nevbar li{
+
+    display: inline;
+
+    margin-right: 20px;
+
+    cursor: grab;
+
+}
+
+.nevbar a{
+
+    text-decoration: none;
+
+    color: white;
+
+    font-weight: bold;
+
+    font-size: 16px;
+
+}
+
+.content {
+
+    font-family: mitr;
+
+}
+.nevbar img{
+
+    width: 20px;
+
+    height: 20px;
+
+    padding: 0px;
+	
+}
+ .light-mode {
+
+    transition: background-color 0.5s, color 0.5s;
+
+    margin: 0;
+
+    padding: 0;
+}
+ .dark-mode {
+
+    transition: background-color 0.5s, color 0.5s;
+
+    margin: 0;
+
+    padding: 0;
+}
+
+/* Light mode styles */
+
+.light-mode {
+
+    background-color: #f5f5f5;
+
+    color: #333;
+
+}
+
+/* Dark mode styles */
+
+.dark-mode {
+
+    background-color: #333;
+
+    color: #fff;
+}
+
+section {
+
+    padding: 0px;
+
+    text-align: left;
+}
+
+button {
+
+    padding: 0px;
+
+    cursor: pointer;
+
+    font-size: 12px;
+        }
+    .content{
+ 
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+ 
+}
+
+.Topic{
+
+    font-size: 40px;
+
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+
+}
+
+.Example_head {
+
+    font-size: 20px;
+
+    color: red;
+
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    
+}
+
+.Example_content{
+
+    font-family: 'Courier New', Courier, monospace;
+
+    color: gray;
+
+}
+
+.Example_explaine {
+
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+
+    color: rgb(255,20,147);
+
+    font-size: 20px;
+
+}
+
+.Topic_Content{
+
+    font-size: 25px;
+
+}
+
+.Example_head_explaine {
+
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+
+}
+
+.Topic_Content_but_small{
+
+    font-size: 20px;
+
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+}

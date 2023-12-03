@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html>
+<head>
+<link rel="stylesheet" href="CSS Script.css">
+<title>Stuctres</title>
+</head>
+
+<body>
+
+	<header>
+
+		<div class="nevbar">
+
+			<ul>
+
+				<li draggable="true"><a href="Chayaporn.html">Home</a></li>
+
+				<li draggable="true"><a href="C++ Arrays.html">Arrays</a></li>
+
+				<li draggable="true"><a href="C++ Booleans.html">Booleans</a></li>
+
+				<li draggable="true"><a href="C++ Break and Continue.html">Break and Continue</a></li>
+
+				<li draggable="true"><a href="C++ Classes.html">Classes</a></li>
+
+				<li draggable="true"><a href="C++ Comments.html">Comments</a></li>
+
+				<li draggable="true"><a href="C++ Conditions and If Statements.html">Condition and Statements</a></li>
+
+				<li draggable="true"><a href="C++ For Loop.html">For Loop</a></li>
+
+				<li draggable="true"><a href="C++ Functions.html">Functions</a></li>
+
+				<li draggable="true"><a href="C++ Math.html"></a></li>
+
+				<li draggable="true"><a href="C++ Operators.html">Operators</a></li>
+
+				<li draggable="true"><a href="C++ Output.html">Output</a></li>
+
+				<li draggable="true"><a href="C++ Pointers.html">Pointers</a></li>
+
+				<li draggable="true"><a href="C++ References.html">References</a></li>
+
+				<li draggable="true"><a href="C++ Strings.html">Strings</a></li>
+
+				<li draggable="true"><a href="C++ Structures.html">Structures</a></li>
+
+				<li draggable="true"><a href="C++ Switch.html">Swich</a></li>
+
+				<li draggable="true"><a href="C++ Syntax.html">Sytax</a></li>
+
+				<li draggable="true"><a href="C++ User Input.html">User Input</a></li>
+
+				<li draggable="true"><a href="C++ Variables.html">Variables</a></li>
+
+				<li draggable="true"><a href="C++ While Loop.html">While Loop</a></li>
+
+			</ul>
+
+		</div>
+
+		<div class="nevbar">
+
+			<section>
+
+				<button onclick="toggleMode()"><img src="unnamed.png"></button>
+
+			</section>
+
+		</div>
+		
+	</header>
+
+	<div class="Topic">
+
+		<span class="Topic_head"> ++ Strutures</span>
+
+
+		<span class="Topic_Content">
+
+			<br>Struct เป็นการสร้างข้อมูลที่เราสามารถนำเอาข้อมูลชนิดต่างๆกันมารวมเข้าไว้ด้วยกันได้
+
+		</span>
+
+	</div>
+
+	<div class="Example">
+
+		<span class="Example_head">
+
+			<br>Example
+
+		</span>
+
+		<span class="Example_content">
+
+			<br>struct {             // Structure declaration
+
+				<br>  int myNum;         // Member (int variable)
+
+				<br>  string myString;   // Member (string variable)
+
+				<br>} myStructure;       // Structure variable
+
+	
+
+
+		</span>
+
+		<span class="Example_explaine">
+
+			<br>โครงสร้างง่ายๆของ<b>Structures</b>
+
+		</span>
+
+		<span class="Example_head">
+
+			<br><br>ตัวอย่างการใส่ตัวแปรหลายประเภทและตัวอย่างการเรียกกใช้Suructures
+
+		</span>
+		
+		<span class="Example_content">
+	
+			<br>// Create a structure variable called myStructure
+
+			<br>struct {
+
+				<br>  int myNum;
+
+			<br>  string myString;
+
+			<br>} myStructure;
+
+			<br><br>// Assign values to members of myStructure
+
+			<br>myStructure.myNum = 1;
+
+			<br>myStructure.myString = "Hello World!";
+
+			<br><br>// Print members of myStructure
+
+			<br>cout &lt;&lt; myStructure.myNum &lt;&lt; "\n";
+
+			<br>cout &lt;&lt; myStructure.myString &lt;&lt; "\n";
+	
+		</span>
+
+		<span class="Example_explaine">
+
+			<br>เราจะเรียกใช้<b>Structures</b> ด้วย<b>.</b>
+	
+		</span>
+
+		<span class="Example_head">
+
+			<br><br>การใส่<b>Structures</b> มากกว่าหนึ่ง
+		</span>
+
+		<span class="Example_content">
+
+
+			<br><br>struct {
+
+				<br>  int myNum;
+
+			<br>  string myString;
+
+			<br>} myStruct1, myStruct2, myStruct3; // Multiple structure variables separated with commas
+
+		</span>
+
+		<span class="Example_explaine">
+
+			<br>เราสามารถใส่ได้หลายตัวตามตัวอย่าง ด้วย <b>,</b>
+
+		</span>
+
+		<span class="Example_head">
+
+			<br>ตัวอย่างการใส่ชื่อ
+
+		</span>
+
+		<span class="Example_content">
+
+			<br>struct myDataType { // นี้คือชื่อ "myDataType"
+
+			<br>  int myNum;
+
+			<br>  string myString;
+
+			<br>};
+
+		</span>
+
+		<span class="Example_head">
+
+			<br><br>ตัวอย่างของการใช้
+
+		</span>
+
+		<span class="Example_content">
+	
+			<br><br>// Declare a structure named "car"
+
+			<br>struct car {
+			
+				<br>  string brand;
+
+
+			<br> string model;
+
+			<br>  int year;
+
+			<br><br>int main() {
+
+				<br>int main() {
+
+				<br>  // Create a car structure and store it in myCar1;
+
+			<br>  car myCar1;
+
+			<br>  myCar1.brand = "BMW";
+
+			<br>  myCar1.model = "X5";
+
+			<br>  myCar1.year = 1999;
+
+			<br><br>  // Create another car structure and store it in myCar2;
+
+			<br> car myCar2;
+
+			<br>  myCar2.brand = "Ford";
+
+			<br>  myCar2.model = "Mustang";
+
+			<br>  myCar2.year = 1969;
+
+			<br><br>  // Print the structure members
+
+			<br>  cout &lt;&lt; myCar1.brand &lt;&lt; " " &lt;&lt; myCar1.model &lt;&lt; " " &lt;&lt; myCar1.year &lt;&lt; "\n";
+
+			<br>};
+
+		</span>
+
+
+	</div>
+
+	<script src="JavaScript_DragMenu.js"></script>
+
+		<script src="Drak Mode.js"></script>
+
+	</body>
+	</html>
