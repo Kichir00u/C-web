@@ -84,7 +84,7 @@
 
 				<br>3.Compound assignment operators
 
-				<br>4.Increment and decrement
+				<br>4.Increment and decrement operators
 
 				<br>5.Comparison operators
 
@@ -210,10 +210,186 @@
 			<span class="Example_content">
 
 				<br>#include &lt;iostream&gt;
+				<br>using namespace std;
+				<br>int main() {
+				<br>    int a, b;
+				<br>    a = 7;
+				<br>    b = 2;
+				<br><br>    // printing the sum of a and b
+				<br>    cout << "a + b = " << (a + b) << endl;
+				<br><br>    // printing the difference of a and b
+				<br>    cout << "a - b = " << (a - b) << endl;
+				<br><br>// printing the product of a and b
+				<br>    cout << "a * b = " << (a * b) << endl;
+				<br><br>    // printing the division of a by b
+				<br>    cout << "a / b = " << (a / b) << endl;
+				<br><br>    // printing the modulo of a by b
+				<br>    cout << "a % b = " << (a % b) << endl;
+
+			</span>
+			<span class="Example_head">
+
+				<br>Output
+
+			</span>
+
+			<span class="Example_content">
+
+				<br>a + b =9
+				<br>a - b =5
+				<br>a * b =14
+				<br>a / b =3
+				<br>a % b =1
+
+			</span>
+
+			<span class="Example_head">
+
+				<br>ตัวดำเนินการเพิ่มและลด (Increment and Decrement Operators)
+
+			</span>
+
+			<span class="Example_head_explaine">
+
+				<br>C++ ยังจัดเตรียมตัวดำเนินการเพิ่ม ++ เครื่องหมาย บวก 2 ครั้ง และ — เครื่องหมาย ลบ 2 ครั้ง
+				<br><br>++ การเพิ่มค่าครั้งละ 1
+				<br><br>— การลดค่าลงครั้งละ 1
+
+			</span>
+
+			<span class=" Example_head">
+
+				<br><br>ตัวอย่าง
+
 			</span>
 
 
+			<span class="Example_content">
 
+				<br>#include &lt;iostream&gt;
+				<br>using namespace std;
+				<br><br>int main() {
+				<br>    int a = 10, b = 100, result_a, result_b;
+				<br><br>    // incrementing a by 1 and storing the result in result_a
+				<br>    result_a = ++a;
+				<br>    cout &lt;&lt; "result_a = " &lt;&lt; result_a &lt;&lt; endl;
+				<br><br>    // decrementing b by 1 and storing the result in result_b   
+				<br>    result_b = --b;
+				<br>    cout &lt;&lt; "result_b = " &lt;&lt; result_b &lt;&lt; endl;
+				<br><br>    return 0;
+				<br>}
+
+			</span>
+
+			<span class="Example_head">
+
+				<br>Output
+
+			</span>
+
+			<span class="Example_content">
+
+				<br>result_a = 11
+				<br>result_b = 99
+
+			</span>
+
+			<span class="Example_head">
+
+				<br>ตัวดำเนินการกำหนดค่า C++ (Assignment Operators)
+
+			</span>
+
+			<span class="Example_head_explaine">
+
+				<br>ใน C ++ ตัวดำเนินการ Assignment ใช้เพื่อกำหนดค่าให้กับตัวแปร ดังตาราง
+				<table>
+
+					<tr>
+
+						<td>โอเปอเรเตอร์</td>
+
+						<td>ตัวอย่าง</td>
+
+						<td>เทียบเท่ากับ</td>
+
+					</tr>
+
+					<tr>
+
+						<td>=</td>
+						
+						<td>a = b;</td>
+						
+						<td>a = b;</td>
+
+					</tr>
+
+					<tr>
+
+						<td>+=</td>
+
+						<td>a += b;</td>
+
+						<td>a = a + b;</td>
+
+					</tr>
+
+					<tr>
+
+						<td>-=</td>
+
+						<td>a -= b;</td>
+
+						<td>a = a - b;</td>
+
+					</tr>
+
+					<tr>
+
+						<td>*=</td>
+
+						<td>a *= b;</td>
+
+						<td>a = a * b;</td>
+
+					</tr>
+
+					<tr>
+
+						<td>/=</td>
+
+						<td>a /= b;</td>
+
+						<td>a = a / b;</td>
+
+					</tr>
+
+					<tr>
+
+						<td>%=</td>
+
+						<td>a %= b;</td>
+
+						<td>a = a % b;</td>
+
+					</tr>
+
+				</table>
+
+			</span>
+
+			<span class="Example_head">
+
+				<br><br>ตัวอย่าง
+
+			</span>
+
+			<span class="Example_content">
+
+				
+
+			</span>
 
 		</div>
 
