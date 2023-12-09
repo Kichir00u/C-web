@@ -134,7 +134,11 @@ button {
 
     font-family: 'Courier New', Courier, monospace;
 
-    color: gray;
+    background-color: rgb(0,128,128);
+
+    margin: 0px;
+
+    padding: 0px;
 
 }
 
@@ -145,6 +149,7 @@ button {
     color: rgb(255,20,147);
 
     font-size: 20px;
+
 
 }
 
@@ -157,6 +162,8 @@ button {
 .Example_head_explaine {
 
     font-family: Verdana, Geneva, Tahoma, sans-serif;
+ 
+    font-size: medium;
 
 }
 
@@ -169,13 +176,17 @@ button {
 }
 table{
 
-    font-family: arial, sans-serif;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+ 
     border-collapse: collapse;
+
     width: 100%;
+
+    background-color: rgb(245,222,179);
 
 }
 td, th {
-    border: 1px solid #dddddd;
+    border: 2px solid black;
     text-align: left;
     padding: 8px;
 }
