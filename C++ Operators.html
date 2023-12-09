@@ -78,25 +78,21 @@
 				<br>ตัวดำเนินการถูกใช้เพื่อดำเนินการกับตัวแปรและค่าคงที่สำหรับการสร้าง Expression เพื่อทำงานโปรแกรม ในภาษา C++ มีตัวดำเนินการประเภทต่างๆ ได้แก่
 				<span class="Topic_Content_but_small">
 
-				<br>1.Assignment operator
+					<ol>
 
-				<br>2.Arithmetic operators
+						<li>Arithmetic Operators</li>
 
-				<br>3.Compound assignment operators
+						<li>Assignment Operators</li>
 
-				<br>4.Increment and decrement operators
+						<li>Relational Operators</li>
 
-				<br>5.Comparison operators
+						<li>Logical Operators</li>
 
-				<br>6.Logical operators
+						<li>Bitwise Operators</li>
 
-				<br>7.Conditional ternary operator
+						<li>Other Operators</li>
 
-				<br>8.Bitwise operators
-
-				<br>9.Explicit type casting operator
-
-				<br>10.Operator precedence
+					</ol>
 
 			</span>
 
@@ -121,7 +117,11 @@
 
 			</span>
 
+			<span class="Example_head">
 
+				<br><br>ตัวอย่าง
+
+			</span>
 
 			<span class="Example_content">
 
@@ -162,21 +162,21 @@
 					<tr>
 
 						<td>+</td>
-						<td>Addition</td>
+						<td>บวก (Addition)</td>
 						<td>c = a + b</td>
 
 					</tr>
 					<tr>
 
 						<td>-</td>
-						<td>Subtraction</td>
+						<td>ลบ (Subtraction)</td>
 						<td>c = a - b</td>
 
 					</tr>
 					<tr>
 
 						<td>*</td>
-						<td>Multiplication</td>
+						<td>คูณ (Multiplication)</td>
 						<td>c = a * b</td>
 
 					</tr>
@@ -184,7 +184,7 @@
 					<tr>
 
 						<td>/</td>
-						<td>Division</td>
+						<td>หาร (Division)</td>
 						<td>c = a / b</td>
 
 					</tr>
@@ -192,7 +192,7 @@
 					<tr>
 
 						<td>%</td>
-						<td>Modulo</td>
+						<td>หารเอาผลลัพธ์เฉพาะเศษ (Modulus)</td>
 						<td>c = a % b</td>
 
 					</tr>
@@ -201,11 +201,11 @@
 				</table>
 			</span>
 
-			<div class="Example_head">
+			<span class="Example_head">
 
 				<br>ตัวอย่าง
 
-			</div>
+			</span>
 
 			<span class="Example_content">
 
@@ -216,17 +216,18 @@
 				<br>    a = 7;
 				<br>    b = 2;
 				<br><br>    // printing the sum of a and b
-				<br>    cout << "a + b = " << (a + b) << endl;
+				<br>    cout &lt;&lt; "a + b = " &lt;&lt; (a + b) << endl;
 				<br><br>    // printing the difference of a and b
-				<br>    cout << "a - b = " << (a - b) << endl;
+				<br>    cout &lt;&lt; "a - b = " &lt;&lt; (a - b) << endl;
 				<br><br>// printing the product of a and b
-				<br>    cout << "a * b = " << (a * b) << endl;
+				<br>    cout &lt;&lt; "a * b = " &lt;&lt; (a * b) << endl;
 				<br><br>    // printing the division of a by b
-				<br>    cout << "a / b = " << (a / b) << endl;
+				<br>    cout &lt;&lt; "a / b = " &lt;&lt; (a / b) &lt;&lt; endl;
 				<br><br>    // printing the modulo of a by b
-				<br>    cout << "a % b = " << (a % b) << endl;
+				<br>    cout &lt;&lt; "a % b = " &lt;&lt; (a % b) &lt;&lt; endl;
 
 			</span>
+
 			<span class="Example_head">
 
 				<br>Output
@@ -245,15 +246,15 @@
 
 			<span class="Example_head">
 
-				<br>ตัวดำเนินการเพิ่มและลด (Increment and Decrement Operators)
+				<br><br>ตัวดำเนินการเพิ่มและลด (Increment and Decrement Operators)
 
 			</span>
 
 			<span class="Example_head_explaine">
 
-				<br>C++ ยังจัดเตรียมตัวดำเนินการเพิ่ม ++ เครื่องหมาย บวก 2 ครั้ง และ — เครื่องหมาย ลบ 2 ครั้ง
+				<br>C++ ยังจัดเตรียมตัวดำเนินการเพิ่ม ++ เครื่องหมาย บวก 2 ครั้ง และ -- เครื่องหมาย ลบ 2 ครั้ง
 				<br><br>++ การเพิ่มค่าครั้งละ 1
-				<br><br>— การลดค่าลงครั้งละ 1
+				<br><br>-- การลดค่าลงครั้งละ 1
 
 			</span>
 
@@ -296,7 +297,7 @@
 
 			<span class="Example_head">
 
-				<br>ตัวดำเนินการกำหนดค่า C++ (Assignment Operators)
+				<br><br>ตัวดำเนินการกำหนดค่า C++ (Assignment Operators)
 
 			</span>
 
@@ -381,15 +382,484 @@
 
 			<span class="Example_head">
 
-				<br><br>ตัวอย่าง
+				<br>ตัวอย่าง
 
 			</span>
 
 			<span class="Example_content">
 
-				
+				<br>#include &lt;iostream&gt;
+				<br><br>using namespace std;
+				<br>int main() {
+				<br>    int a, b;
+				<br><br>   // 2 is assigned to a
+				<br>    a = 2;
+				<br> <br>   // 7 is assigned to b
+				<br>   b = 7;
+				<br><br>    cout << "a = " << a << endl;
+				<br>    cout << "b = " << b << endl;
+				<br>    cout << "\nAfter a += b;" << endl;
+				<br><br>    // assigning the sum of a and b to a
+				<br>    a += b;  // a = a +b
+				<br>    cout << "a = " << a << endl;
+				<br><br>    return 0;
+				<br>}
+
 
 			</span>
+
+			<span class="Example_head">
+
+				<br><br>Output
+
+			</span>
+
+			<span class="Example_content">
+
+				<br>a = 2
+				<br>b = 2
+				<br><br>After a += b;
+				<br>a = 9
+
+			</span>
+
+			<span class="Example_head">
+
+				<br><br>ตัวดำเนินการแบบสัมพันธ์ C++ (Relational Operators)
+
+			</span>
+
+			<span class="Example_head_explaine">
+
+				<br>ใช้ตัวดำเนินการเชิงสัมพันธ์ เพื่อตรวจสอบความสัมพันธ์ระหว่างตัวถูกดำเนินการ 2 ตัว ดังตัวอย่าง
+
+			</span>
+
+			<span class="Example_content">
+
+				<br>// ตรวจสอบว่า a มากกว่า b  หรือไม่?
+				<br>a > b;
+
+			</span>
+
+			<span class="Example_explaine">
+
+				<br>นี่ > คือตัวดำเนินการเชิงสัมพันธ์ มันตรวจสอบว่า a มีค่ามากกว่า b หรือไม่.
+				<br>ถ้าความสัมพันธ์เป็นจริงก็จะส่งกลับเป็น 1 ในขณะที่ถ้าความสัมพันธ์เป็นเท็จก็จะส่งกลับเป็น 0
+
+			</span>
+
+			<table>
+
+				<tr>
+
+					<td>ตัวดำเนินการ</td>
+
+					<td>ความหมาย</td>
+
+					<td>ตัวอย่าง</td>
+
+				</tr>
+
+				<tr>
+
+					<td>==</td>
+
+					<td>เท่ากับ</td>
+					
+					<td>3 == 5 เป็นเท็จ</td>
+
+				</tr>
+
+				<tr>
+
+					<td>!=</td>
+					<td>ไม่เท่ากับ</td>
+					<td>3 != 5 เป็นจริง</td>
+
+				</tr>
+
+				<tr>
+
+					<td>&gt;</td>
+					
+					<td>มากกว่า</td>
+
+					<td>3 &gt; 5 เป็นเท็จ</td>
+
+				</tr>
+
+				<tr>
+
+					<td>&lt;</td>
+
+					<td>น้อยกว่า</td>
+
+					<td>3 &lt; 5 เป็นจริง</td>
+
+				</tr>
+
+				<tr>
+
+					<td>&gt;=</td>
+
+					<td>มากกว่าหรือเท่ากับ</td>
+
+					<td>3 &gt;= 5 เป็นเท็จ</td>
+
+				</tr>
+
+				<tr>
+
+					<td>&lt;=</td>
+
+					<td>น้อยกว่าหรือเท่ากับ</td>
+
+					<td>3 &lt;= 5 เป็นจริง</td>
+
+				</tr>
+
+			</table>
+
+			<span class="Example_head">
+
+				<br>ตัวอย่าง
+
+			</span>
+
+			<span class="Example_content">
+
+				<br><br>#include &lt;iostream&gt;
+				<br>using namespace std;
+				<br><br>int main() {
+				<br>    int a, b;
+				<br>    a = 3;
+				<br>    b = 5;
+				<br>    bool result;
+				<br><br>   result = (a == b);   // false
+				<br>    cout << "3 == 5 is " << result << endl;
+				<br><br>    result = (a != b);  // true
+				<br>    cout << "3 != 5 is " << result << endl;
+				<br><br>    result = a > b;   // false
+				<br>    cout << "3 > 5 is " << result << endl;
+				<br><br>    result = a < b;   // true
+				<br>    cout << "3 < 5 is " << result << endl;
+				<br><br>    result = a >= b;  // false
+				<br>    cout << "3 >= 5 is " << result << endl;
+				<br><br>    result = a <= b;  // true
+				<br>   cout << "3 <= 5 is " << result << endl;
+				<br><br>    return 0;
+				<br>}
+
+			</span>
+
+			<span class="Example_head">
+
+				<BR>Output
+
+			</span>
+
+			<span class="Example_content">
+
+				<br>3 ==5 is 0
+				<br>3 != 5 is 1
+				<br>3 &gt; is 0
+				<br>3 &lt; is 1
+				<br>3 &gt;= is 0
+				<br>3 &lt;= is 1
+
+			</span>
+
+			<span class="Example_head">
+
+				<br><br>ตัวดำเนินการตรรกะ C ++ (Logical Operators)
+				
+			</span>
+
+			<span class="Example_head_explaine">
+
+				<br>นิพจน์ (Expression) คือ กลุ่มของข้อมูลซึ่งอาจจะอยู่ในรูปของค่าคงที่หรือตัวแปรมาดำเนินการโดยใช้เครื่องหมายต่าง ๆ ตัวดำเนินการทางตรรกะที่ใช้ในการตรวจสอบว่าการแสดงออกเป็นจริงหรื
+				<br>เท็จ หากการแสดงออกเป็นจริงก็จะส่งกลับเป็น 1 (true) ในขณะที่ถ้าการแสดงออกเป็นเท็จก็จะส่งกลับเป็น 0 (false)
+
+			</span>
+
+			<table>
+
+				<tr>
+
+					<td>ตัวดำเนินการ</td>
+
+					<td>ตัวอย่าง</td>
+
+					<td>ความหมาย</td>
+
+				</tr>
+
+				<tr>
+
+					<td>&&</td>
+
+					<td>นิพจน์1 && นิพจน์2</td>
+
+					<td>Logical AND.<br>ถ้านิพจน์ทั้งสองจริง ก็จะให้ค่าความจริงเป็น จริง</td>
+
+				</tr>
+
+				<tr>
+
+					<td>||</td>
+
+					<td>นิพจน์1 || นิพจน์2</td>
+
+					<td>Logical OR.<br>ถ้ามีนิพจน์ตัวใดตัวหนึ่งจริง ก็จะให้ค่าความจริงเป็น จริง</td>
+
+				</tr>
+
+				<tr>
+
+					<td>!</td>
+
+					<td>! นิพจน์</td>
+
+					<td>Logical NOT.<br>เป็นการสลับค่าทางตรรกะของนิพจน์ จากจริงเป็นเท็จหรือเท็จเป็นจริง</td>
+
+				</tr>
+
+			</table>
+
+			<span class="Example_head">
+
+				<br><br>ตัวอย่าง
+
+			</span>
+
+			<span class="Example_content">
+				
+				<br>#include &lt;iostream&gt;
+				<br>using namespace std;
+				<br><br>int main() {
+				<br>    bool result;
+				<br>	result = (3 != 5) && (3 < 5);     // true
+				<br>    cout << "(3 != 5) && (3 < 5) is " &lt;&lt; result &lt;&lt; endl;
+				<br>    result = (3 == 5) && (3 < 5);    // false
+				<br>    cout << "(3 == 5) && (3 < 5) is " &lt;&lt; result &lt;&lt; endl;
+				<br><br>    result = (3 == 5) && (3 > 5);    // false
+				<br>    cout << "(3 == 5) && (3 > 5) is " &lt;&lt; result &lt;&lt; endl;
+				<br><br>   result = (3 != 5) || (3 < 5);    // true
+				<br>    cout << "(3 != 5) || (3 < 5) is " &lt;&lt; result &lt;&lt; endl;
+				<br><br>    result = (3 != 5) || (3 > 5);    // true
+				<br>    cout << "(3 != 5) || (3 > 5) is " << result << endl;
+				<br><br>    result = (3 == 5) || (3 > 5);    // false
+				<br>    cout << "(3 == 5) || (3 > 5) is " << result << endl;
+				<br><br>    result = !(5 == 2);    // true
+				<br>    cout << "!(5 == 2) is " << result << endl;
+				<br><br>    result = !(5 == 5);    // false
+				<br>    cout << "!(5 == 5) is " << result << endl;
+				<br><br>    return 0;
+				<br>}
+
+			</span>
+
+			<span class="Example_head">
+
+				<br>Optput
+
+			</span>
+
+			<span class="Example_content">
+
+				<br>(3 != 5) && (3 &lt; 5) is 1
+				<br>(3 == 5) && (3 &lt; 5) is 0
+				<br>(3 == 5) && (3 &gt; 5) is 0
+				<br>(3 != 5) || (3 &lt; 5) is 1
+				<br>(3 != 5) || (3 &gt; 5) is 1
+				<br>(3 == 5) || (3 &gt; 5) is 0
+				<br>! (5 == 2) is 1
+				<br>! (5 == 5) is 0
+				
+			</span>
+
+			<span class="Example_explaine">
+
+				<br><br><b>คำอธิบายของโปรแกรมตัวดำเนินการเชิงตรรกะ</b>
+				<br>(3 != 5) && (3 &lt; 5) ประเมินเป็น 1 เพราะทั้งตัวถูกดำเนินการ (3 != 5) และ (3 &lt; 5) เป็น1 (จริง)
+				<br>(3 == 5) && (3 &lt; 5) ประเมินเป็น 0 เนื่องจากตัวถูกดำเนินการ (3 == 5) เป็น 0 (เท็จ)
+				<br>(3 == 5) && (3 &gt; 5) ประเมินเป็น 0 เพราะทั้งตัวถูกดำเนินการ (3 == 5) และ (3 &gt; 5) เป็น 0 (เท็จ)
+				<br>(3 != 5) || (3 &lt; 5) ประเมินเป็น 1 เพราะทั้งตัวถูกดำเนินการ (3 != 5) และ (3 &lt; 5) เป็น1 (จริง)
+				<br>(3 != 5) || (3 &gt; 5) ประเมินเป็น 1 เนื่องจากตัวถูกดำเนินการ (3 != 5) เป็น1 (จริง)
+				<br>(3 == 5) || (3 &gt; 5) ประเมินเป็น 0 เพราะทั้งตัวถูกดำเนินการ (3 == 5) และ (3 &gt; 5) เป็น 0 (เท็จ)
+				<br>!(5 == 2) ประเมินเป็น 1 เนื่องจากตัวถูกดำเนินการ (5 == 2) เป็น 0 (เท็จ)
+				<br>!(5 == 5) ประเมินเป็น 0 เนื่องจากตัวถูกดำเนินการ (5 == 5) คือ 1 (จริง)
+
+			</span>
+			
+			<span class="Example_head">
+
+				<br><br>ตัวดำเนินการระดับบิต (Bitwise Operators)
+
+			</span>
+
+			<span class="Example_head_explaine">
+
+				<br>ใน C ++ ตัวดำเนินการระดับบิตถูกใช้เพื่อดำเนินการกับแต่ละบิต พวกเขาเท่านั้นที่สามารถใช้ควบคู่กับชนิดข้อมูล char และ int
+
+			</span>
+
+			<table>
+
+				<tr>
+
+					<td>Operator</td>
+
+					<td>Description</td>
+
+				</tr>
+
+				<tr>
+
+					<td>&</td>
+
+					<td>Binary AND</td>
+
+				</tr>
+
+				<tr>
+
+					<td>|</td>
+
+					<td>Binary OR</td>
+
+				</tr>
+
+				<tr>
+
+					<td>^</td>
+
+					<td>Binary XOR</td>
+
+				</tr>
+
+				<tr>
+
+					<td>~</td>
+
+					<td>Binary One&#39;s Complement</td>
+
+				</tr>
+
+				<tr>
+
+					<td>&lt;&lt;</td>
+
+					<td>Binary Shift Left</td>
+
+				</tr>
+
+				<tr>
+
+					<td>&gt;&gt;</td>
+
+					<td>Binary Shift Right</td>
+
+				</tr>
+
+			</table>
+
+			<span class="Example_head">
+
+				<br><br>ตัวดำเนินการ C++ อื่นๆ (Other Operators)
+
+			</span>
+
+			<span class="Example_head_explaine">
+
+				<br>ต่อไปนี้คือรายการตัวดำเนินการทั่วไปอื่นๆ ที่มีอยู่ใน C++ เราจะเรียนรู้เกี่ยวกับพวกเขาในบทช่วยสอนในภายหลัง
+
+			</span>
+
+			<table>
+
+				<tr>
+
+					<td>ตัวดำเนินการ</td>
+
+					<td>คำอธิบาย</td>
+
+					<td>ตัวอย่าง</td>
+
+				</tr>
+
+				<tr>
+
+					<td>sizeof</td>
+
+					<td>ส่งกลับขนาดของชนิดข้อมูล</td>
+
+					<td>sizeof(int); // 4</td>
+
+				</tr>
+
+				<tr>
+
+					<td>?:</td>
+
+					<td>ส่งคืนค่าตามเงื่อนไข</td>
+					
+					<td>string result = (5 &gt; 0) ? "even" : "odd"; // "even"</td>
+
+				</tr>
+
+				<tr>
+
+					<td>&</td>
+
+					<td>หมายถึงที่อยู่หน่วยความจำของตัวถูกดำเนินการ</td>
+
+					<td>&num; // address of num</td>
+
+				</tr>
+
+				<tr>
+
+					<td>.</td>
+
+					<td>เข้าถึงสมาชิกของตัวแปร struct หรือคลาสอ็อบเจกต์</td>
+
+					<td>s1.marks = 92;</td>
+
+				</tr>
+
+				<tr>
+
+					<td>-></td>
+
+					<td>ใช้กับพอยน์เตอร์เพื่อเข้าถึงคลาสหรือตัวแปรโครงสร้าง</td>
+
+					<td>ptr-&gt;marks = 92;</td>
+
+				</tr>
+
+				<tr>
+
+					<td>&lt;&lt;</td>
+
+					<td>พิมพ์ค่าเอาต์พุต</td>
+
+					<td>cout << 5;</td>
+
+				</tr>
+
+				<tr>
+
+					<td>&gt;&gt;</td>
+
+					<td>รับค่าอินพุต</td>
+
+					<td>cin &gt;&gt; num;</td>
+
+				</tr>
+
+			</table>
 
 		</div>
 
